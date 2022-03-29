@@ -4,7 +4,7 @@ This wiki provides the steps to setup Raspberry Pi 3B/B+ and to deploy the Pytho
 
 ## Raspberry Pi Setup
 
-First step is to configure a Raspberry Pi to be able to run docker and docker swarm. You can optionally install some additional useful software as discussed in the [Raspberry Pi Setup](raspberry-pi-setup.md) page.
+First step is to configure a Raspberry Pi to be able to run docker and docker swarm. You can optionally install some additional useful software as discussed in the [Raspberry Pi Setup](Raspberry-Pi-Setup) page.
 
 ## Docker Swarm Setup
 
