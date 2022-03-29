@@ -8,8 +8,8 @@ First step is to configure a Raspberry Pi to be able to run docker and docker sw
 
 ## Docker Swarm Setup
 
-Second setup is to setup the docker swarm along with some utility services such as registry and portainer in the [Docker Swarm Setup](docker-swarm-setup.md) page.
+Second setup is to setup the docker swarm along with some utility services such as registry and portainer in the [Docker Swarm Setup](Docker-Swarm-Setup) page.
 
 ## Application Build and Deployment
 
-Last step is to build the Python Flask application into an image and then deploy that image on docker swarm using directions on the [Application Deployment](application-deployment.md) page.
+Last step is to build the Python Flask application into an image and then deploy that image on docker swarm using directions on the [Application Deployment](Application-Deployment) page.
